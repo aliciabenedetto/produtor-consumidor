@@ -1,5 +1,3 @@
-#!/bin/sh
-# compila e roda os 6 casos
 gcc -O2 -pthread -o prodcons prodcons.c || exit 1
 
 for T in 1 16; do

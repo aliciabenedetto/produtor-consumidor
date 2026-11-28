@@ -2,7 +2,7 @@
  * Produtor x Consumidor com pthreads
  * Aluna: Alicia Benedetto Lima
  *
- * Fontes de consulta/inspiração:
+ * Fontes:
  *  - Tanenbaum, Sistemas Operacionais Modernos, seção 2.3
  *  - Downey, The Little Book of Semaphores
  *  - man pages do pthreads (pthread_create, sem_init, pthread_mutex_lock...)
